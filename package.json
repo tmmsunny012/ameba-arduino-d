@@ -1,0 +1,8 @@
+{
+  "name": "framework-arduinoamebad",
+  "version": "3.1.8",
+  "description": "Realtek AmebaD Arduino SDK framework for PlatformIO",
+  "keywords": ["framework", "arduino", "amebad", "realtek", "rtl8722dm", "rtl8720dn"],
+  "type": "framework",
+  "system": "*"
+}

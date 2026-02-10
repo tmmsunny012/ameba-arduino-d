@@ -1,0 +1,29 @@
+{
+  "build": {
+    "core": "ambd",
+    "cpu": "cortex-m33",
+    "extra_flags": "-mthumb -DCORE_RTL8721DM -DBOARD_SPARKFUN_AWCU488 -DArduino_STD_PRINTF",
+    "f_cpu": "200000000L",
+    "mcu": "rtl8721dm",
+    "variant": "sparkfun_thingplus-awcu488",
+    "ldscript": "amebad_img2_is_arduino_std.ld"
+  },
+  "debug": {
+    "jlink_device": "Cortex-M33",
+    "default_tool": "jlink",
+    "onboard_tools": ["jlink"]
+  },
+  "frameworks": ["arduino"],
+  "name": "SparkFun AzureWave Thing Plus (RTL8721DM)",
+  "upload": {
+    "maximum_ram_size": 524288,
+    "maximum_size": 2097152,
+    "protocol": "serial",
+    "speed": 1500000,
+    "erase_flash": "Disable",
+    "auto_mode": "Disable",
+    "require_upload_port": true
+  },
+  "url": "https://www.sparkfun.com/products/19957",
+  "vendor": "SparkFun"
+}

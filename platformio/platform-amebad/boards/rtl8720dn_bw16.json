@@ -1,0 +1,29 @@
+{
+  "build": {
+    "core": "ambd",
+    "cpu": "cortex-m33",
+    "extra_flags": "-mthumb -DCORE_RTL8720DN -DBOARD_AITHINKER_BW16 -DArduino_STD_PRINTF",
+    "f_cpu": "200000000L",
+    "mcu": "rtl8720dn",
+    "variant": "rtl8720dn_bw16",
+    "ldscript": "amebad_img2_is_arduino_std.ld"
+  },
+  "debug": {
+    "jlink_device": "Cortex-M33",
+    "default_tool": "jlink",
+    "onboard_tools": ["jlink"]
+  },
+  "frameworks": ["arduino"],
+  "name": "Ai-Thinker BW16 (RTL8720DN)",
+  "upload": {
+    "maximum_ram_size": 524288,
+    "maximum_size": 2097152,
+    "protocol": "serial",
+    "speed": 1500000,
+    "erase_flash": "Disable",
+    "auto_mode": "Enable",
+    "require_upload_port": true
+  },
+  "url": "https://www.amebaiot.com/en/amebad/",
+  "vendor": "Ai-Thinker"
+}

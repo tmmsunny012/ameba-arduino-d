@@ -1,0 +1,29 @@
+{
+  "build": {
+    "core": "ambd",
+    "cpu": "cortex-m33",
+    "extra_flags": "-mthumb -DCORE_RTL8720DF -DBOARD_UBLOX_NORAW30 -DArduino_STD_PRINTF",
+    "f_cpu": "200000000L",
+    "mcu": "rtl8720df",
+    "variant": "u-blox_nora-w30",
+    "ldscript": "amebad_img2_is_arduino_std.ld"
+  },
+  "debug": {
+    "jlink_device": "Cortex-M33",
+    "default_tool": "jlink",
+    "onboard_tools": ["jlink"]
+  },
+  "frameworks": ["arduino"],
+  "name": "u-blox NORA-W30 series (RTL8720DF)",
+  "upload": {
+    "maximum_ram_size": 524288,
+    "maximum_size": 2097152,
+    "protocol": "serial",
+    "speed": 921600,
+    "erase_flash": "Disable",
+    "auto_mode": "Disable",
+    "require_upload_port": true
+  },
+  "url": "https://www.u-blox.com/en/product/nora-w30-series",
+  "vendor": "u-blox"
+}

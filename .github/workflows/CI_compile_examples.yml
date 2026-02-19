@@ -120,8 +120,8 @@ jobs:
               name: realtek:AmebaD
           libraries: |
             # The sketches typically don't have any external library dependencies, just some:
-            - source-url: https://github.com/Ameba-AIoT/ameba-arduino-d/raw/dev/Arduino_zip_libraries/AmebaMotors.zip
-            - source-url: https://github.com/Ameba-AIoT/ameba-arduino-d/raw/dev/Arduino_zip_libraries/AmebaEink.zip
+            - source-path: Arduino_zip_libraries/AmebaMotors
+            - source-path: Arduino_zip_libraries/AmebaEink
             - name: "SparkFun ADXL313 Arduino Library"
             - name: "SdFat - Adafruit Fork"
           verbose: false
@@ -143,8 +143,8 @@ jobs:
               name: realtek:AmebaD
           libraries: |
             # The sketches typically don't have any external library dependencies, just some:
-            - source-url: https://github.com/Ameba-AIoT/ameba-arduino-d/raw/master/Arduino_zip_libraries/AmebaMotors.zip
-            - source-url: https://github.com/Ameba-AIoT/ameba-arduino-d/raw/master/Arduino_zip_libraries/AmebaEink.zip
+            - source-path: Arduino_zip_libraries/AmebaMotors
+            - source-path: Arduino_zip_libraries/AmebaEink
             - name: "SparkFun ADXL313 Arduino Library"
             - name: "SdFat - Adafruit Fork"
           verbose: false

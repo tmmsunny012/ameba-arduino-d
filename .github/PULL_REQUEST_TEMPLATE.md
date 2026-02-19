@@ -4,7 +4,7 @@
 1. [ ] Please provide specific title that describe the change (*eg. Update Readme.md*)
 2. [ ] Please provide related links (*eg. This Pull Request is a fix of #issue_number*)
 3. [ ] Please **update the license/declaration** if applicable (*eg. Usage of other projects/apis/libs code*)
-4. [ ] Please check [Contributing guide](https://github.com/ambiot/ambd_arduino/blob/dev/CONTRIBUTING.md)
+4. [ ] Please check [Contributing guide](https://github.com/Ameba-AIoT/ameba-arduino-d/blob/dev/CONTRIBUTING.md)
 5. [ ] Please **confirm option to "Allow edits and access to secrets by maintainers"** when opening a Pull Request
 
 *This entire section above can be deleted if all items are checked.*

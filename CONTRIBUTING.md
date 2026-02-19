@@ -4,13 +4,13 @@
 
 * **Do not open up a GitHub issue if the bug is for NDA or close source SDK**, and instead to refer to NDA or close source channel.
 
-* **Ensure the bug was not already reported** by searching on GitHub under [Issues](https://github.com/ambiot/ambd_arduino/issues).
+* **Ensure the bug was not already reported** by searching on GitHub under [Issues](https://github.com/Ameba-AIoT/ameba-arduino-d/issues).
 
-* If you're unable to find an open issue addressing the problem, [open a new one](https://github.com/ambiot/ambd_arduino/issues/new). Be sure to include a **title and clear description**, as much relevant information as possible, and a **code sample** or an **executable test case** demonstrating the expected behavior that is not occurring.
+* If you're unable to find an open issue addressing the problem, [open a new one](https://github.com/Ameba-AIoT/ameba-arduino-d/issues/new). Be sure to include a **title and clear description**, as much relevant information as possible, and a **code sample** or an **executable test case** demonstrating the expected behavior that is not occurring.
 
 #### **Update a patch that fixes a bug?**
 
-* Open a new GitHub [Pull Request](https://github.com/ambiot/ambd_arduino/pulls) with the patch. 
+* Open a new GitHub [Pull Request](https://github.com/Ameba-AIoT/ameba-arduino-d/pulls) with the patch. 
 
 * Ensure the PR description clearly describes the problem and solution. Include the relevant issue number if applicable.
 
@@ -30,7 +30,7 @@ Changes that are cosmetic in nature and do not add anything substantial to the s
 
 * Ask any question about how to use the SDK in the [AmebaIoT Open source forum](https://forum.amebaiot.com/).
 
-* Or refer to [FAQ](https://forum.amebaiot.com/c/faq/48), [GitHub WiKi](https://github.com/ambiot/ambd_arduino/wiki), [Ameba homepage](https://www.amebaiot.com/en/ameba-arduino-summary/).
+* Or refer to [FAQ](https://forum.amebaiot.com/c/faq/48), [GitHub WiKi](https://github.com/Ameba-AIoT/ameba-arduino-d/wiki), [Ameba homepage](https://www.amebaiot.com/en/ameba-arduino-summary/).
 
 #### **Contribute to the documentation?**
 

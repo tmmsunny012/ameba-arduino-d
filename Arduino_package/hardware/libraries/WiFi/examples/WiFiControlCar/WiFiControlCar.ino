@@ -3,7 +3,7 @@
  *  and control it using web interface over WiFi
  *
  *  Library needed: 
- *      AmebaMotor.zip  (download at https://github.com/ambiot/ambd_arduino/blob/master/Arduino_zip_libraries/AmebaMotors.zip)
+ *      AmebaMotor.zip  (download at https://github.com/Ameba-AIoT/ameba-arduino-d/blob/master/Arduino_zip_libraries/AmebaMotors.zip)
  *      PS: You may add this zip library using Arduino IDE directly
  *
  *  Demo Video Available at:

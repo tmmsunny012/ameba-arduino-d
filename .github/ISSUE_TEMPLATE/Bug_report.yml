@@ -6,9 +6,9 @@ body:
     attributes:
       value: |
         * Please check [Online Documentation](https://www.amebaiot.com/en/ameba-arduino-summary/)
-        * Please check [FAQ](https://forum.amebaiot.com/c/faq/48), [forum](https://forum.amebaiot.com/) and [GitHub Wiki](https://github.com/ambiot/ambd_arduino/wiki)
-        * Please check and search in [List of closed issues](https://github.com/ambiot/ambd_arduino/issues?q=is%3Aissue+is%3Aclosed)
-        * Please check and search in [List of existing issues](https://github.com/ambiot/ambd_arduino/issues?q=is%3Aopen+is%3Aissue)
+        * Please check [FAQ](https://forum.amebaiot.com/c/faq/48), [forum](https://forum.amebaiot.com/) and [GitHub Wiki](https://github.com/Ameba-AIoT/ameba-arduino-d/wiki)
+        * Please check and search in [List of closed issues](https://github.com/Ameba-AIoT/ameba-arduino-d/issues?q=is%3Aissue+is%3Aclosed)
+        * Please check and search in [List of existing issues](https://github.com/Ameba-AIoT/ameba-arduino-d/issues?q=is%3Aopen+is%3Aissue)
         * If still experiencing the issue, please provide as many details as possible below about your hardware, environment setup and software.
   - type: input
     id: br-boards
@@ -38,10 +38,13 @@ body:
     id: br-version
     attributes:
       label: Version
-      description: What version of ambpro2_arduino SDK? Please use the latest version if possible.
+      description: What version of ameba-arduino-d SDK? Please use the latest version if possible.
       options:
         - latest dev (checkout manually)
         - latest master (checkout manually)
+        - v3.2.0
+        - v3.1.8
+        - v3.1.7
         - v3.1.6
         - v3.1.5
         - v3.1.4

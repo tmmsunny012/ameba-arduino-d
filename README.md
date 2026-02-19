@@ -1,57 +1,82 @@
-# Ameba Arduino SDK (ambd_arduino)
+# Ameba Arduino SDK (AmebaD)
 
+Arduino-compatible SDK for Realtek's **AmebaD** family of Wi-Fi + Bluetooth LE microcontrollers.
+Based on dual-core ARM Cortex-M33 (200 MHz) + Cortex-M23, with 802.11 a/b/g/n Wi-Fi and BLE 5.0.
 
-## 1. About `dev` & `master` branch
+## Supported Boards
 
-|Branch|Usage|json links|
-|:-----|:-----|:-----|
-|`master` | stable release| https://github.com/Ameba-AIoT/ameba-arduino-d/raw/master/Arduino_package/package_realtek_amebad_index.json|
-|`dev`| merge `Pull Request` & early release| https://github.com/Ameba-AIoT/ameba-arduino-d/raw/dev/Arduino_package/package_realtek_amebad_early_index.json|
+| Board | SoC | Wi-Fi | Notes |
+|-------|-----|-------|-------|
+| AMB21 / AMB22 | RTL8722DM / RTL8722CSM | 2.4 + 5 GHz | Full-featured dev board, 29 GPIO |
+| AMB23 | RTL8722DM Mini | 2.4 + 5 GHz | Compact form factor |
+| BW16 / BW16-TypeC | RTL8720DN | 2.4 GHz | Ai-Thinker module, 13 GPIO |
+| SparkFun AW-CU488 | RTL8721DM | 2.4 + 5 GHz | SparkFun Thing Plus form factor |
+| AMB25 | RTL8720DF | 2.4 GHz | 4MB flash |
+| AMB26 | RTL8720DF | 2.4 GHz | 4MB flash |
+| u-blox NORA-W30 | RTL8720DF | 2.4 GHz | u-blox module |
+| SparkFun NORA-W306 | RTL8720DF | 2.4 GHz | SparkFun Thing Plus |
+| Datalogger Kevin's Lab | RTL8720DF | 2.4 GHz | Arduino IDE only |
 
+## Branches
 
-For all `release` information, please visit this [link](https://github.com/Ameba-AIoT/ameba-arduino-d/releases).
+| Branch | Usage | Boards Manager URL |
+|--------|-------|--------------------|
+| `master` | Stable release | https://github.com/Ameba-AIoT/ameba-arduino-d/raw/master/Arduino_package/package_realtek_amebad_index.json |
+| `dev` | Pull requests & early release | https://github.com/Ameba-AIoT/ameba-arduino-d/raw/dev/Arduino_package/package_realtek_amebad_early_index.json |
 
-</br>
+For all release information, visit the [Releases page](https://github.com/Ameba-AIoT/ameba-arduino-d/releases).
 
-## 2. How to add Realtek Ameba Arduino package to `Arduino IDE`:
+## Getting Started with Arduino IDE
 
-> You can refer to this link to get started: http://www.amebaiot.com/ameba-arduino-getting-started/
-> , or follow the steps below.
+> Full guide: http://www.amebaiot.com/ameba-arduino-getting-started/
 
-1. **Add Ameba Arduino SDK link to *Arduino IDE Additional Boards Manager***
+1. **Add Boards Manager URL** - In Arduino IDE go to **File > Preferences > Additional Boards Manager URLs** and add:
+   ```
+   https://github.com/Ameba-AIoT/ameba-arduino-d/raw/master/Arduino_package/package_realtek_amebad_index.json
+   ```
 
-    > Arduino IDE 1.6.5 and above versions support third party hardware so please make sure to use the latest Arduino IDE for better experience.
+2. **Install the board** - Open **Tools > Board > Board Manager**, search for `ameba`, and install **Realtek Ameba**.
 
-    Therefore, you need to add Ameba Arduino SDK link in 
-    
-    **"File" -> "Preferences" -> "Additional Boards Manager URLs:"**
+3. **Select your board** - Go to **Tools > Board > AmebaD ARM (32-bits) Boards** and select your model.
 
-    Copy and paste the following link into the field and click "OK",
+## Getting Started with PlatformIO
 
-    https://github.com/Ameba-AIoT/ameba-arduino-d/raw/master/Arduino_package/package_realtek_amebad_index.json
+See [platformio/README.md](platformio/README.md) for setup instructions, or [platformio/porting.md](platformio/porting.md) for full technical documentation.
 
-    > We also suggest to enable "Show verbose output" options on "compilation" and "upload" in Preference for easier debugging.
-    
-    </br>
+Quick start:
+```ini
+; platformio.ini
+[env:bw16]
+platform = amebad
+board = rtl8720dn_bw16
+framework = arduino
+monitor_speed = 115200
+```
 
-2. **Install Ameba board in *"Board Manager"***
+## Repository Structure
 
-    Open **"Tools" -> "Board" -> "Board Manager"**, wait for it to update additional hardware configurations, then type **"ameba"** in the search bar, you will see Realtek Ameba in the list.
+```
+ameba-arduino-d/
+├── Arduino_package/          # Arduino IDE board package (SDK, tools, releases)
+│   ├── hardware/             #   Arduino core, 26 libraries, board variants, Realtek SDK
+│   ├── ameba_d_tools_*/      #   Platform-specific build & upload tools
+│   └── release/              #   Versioned release archives
+├── Arduino_zip_libraries/    # Optional add-on libraries (crypto, display, camera, ML, etc.)
+├── Ameba_misc/               # Supplementary tools, Fritzing parts, firmware images, patches
+├── platformio/               # PlatformIO platform support
+│   ├── platform-amebad/      #   Platform package (boards, build scripts, flasher)
+│   └── project-example/      #   Working example project
+├── .github/                  # CI workflows, issue/PR templates
+├── CONTRIBUTING.md           # Contribution guidelines
+└── CODE_OF_CONDUCT.md        # Contributor Covenant v2.0
+```
 
-    Press **"Install"** to start the installation.
-    
-    </br>
+Each directory contains its own `README.md` with detailed descriptions.
 
-3. **Select your Ameba model in *"Tools" -> "Board" -> "AmebaD ARM (32-bits) Boards"***
+## Contributing
 
-    > Make sure you select the correct model for your board, otherwise your program might not work properly 
+Please read the [Contribution Guidelines](CONTRIBUTING.md) and [Coding Style](https://github.com/Ameba-AIoT/ameba-arduino-d/wiki/Contributing-to-Ameba) before submitting a pull request.
 
-    Now you are **ready** to develop and upload firmware onto Ameba.
+## License
 
-    For more information, please refer to https://www.amebaiot.com/en/ameba-arduino-summary/
-    
-    </br>
-
-## 3. Contributing to Ameba
-
-Please spend 5 mins to read the **Coding Style** and **Contribution Guideline** at [here](https://github.com/Ameba-AIoT/ameba-arduino-d/wiki/Contributing-to-Ameba) before you contribute.
+See [LICENSE](LICENSE) for details.
